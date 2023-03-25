@@ -3,15 +3,16 @@
 
 This is the first article of the HTTPS Explained series, and by the end of this series you will be more familiar with HTTPS than ever before. However, in this article we will be exploring just the following:
 
-What is HTTPS 
+### [What is HTTPS](https://github.com/afrokayie/httpsexplained/wiki/Home/_edit#what-is-https) 
 
-HTTPS or HTTP
 
-Functions of HTTPS
+### [HTTPS or HTTP](https://github.com/afrokayie/httpsexplained/wiki/Home/_edit#https-or-http)
 
-HTTPS Methods
+### [Functions of HTTPS](https://github.com/afrokayie/httpsexplained/wiki/Home/_edit#functions-of-https)
 
-**What is HTTPS?**
+### [HTTPS Methods](https://github.com/afrokayie/httpsexplained/wiki/Home/_edit#https-methods)
+
+#### **What is HTTPS?**
 
 HTTPS means Hypertext Transfer Protocol Secure. This is the protocol used to encrypt and secure data that is being transferred between the client and server, this level of security is enabled by SSL/TLS (Secure Sockets Layer/ Transport Layer Security) and it provides protection against different forms of data manipulation during transfers of information. 
 
@@ -20,7 +21,7 @@ HTTPS can be explained as a security entity that guards data transfers between a
 Without HTTPS, the information we send or receive could be interrupted, intercepted, manipulated, and even stolen by third parties. 
 
 
-**HTTPS or HTTP**
+#### **HTTPS or HTTP**
 
 HTTP simply means Hypertext Transfer Protocol (without the secure).
 
@@ -31,19 +32,19 @@ Just like HTTPS, HTTP is used to transfer data between a client and a server. Ho
 
 **Major Differences between HTTPS and HTTP**
 
-**HTTPS**
+#### **HTTPS**
 - Encrypts data in transit using SSL/TLS
 - Transfers data in plain text
 - Uses port 443 by default
 - Provides authentication using a digital certificate
 
-**HTTP**
+#### **HTTP**
 - Uses port 80 by default
 - Higher SEO rank
 - Lower SEO ran
 - Does not provide authentication for server for client
 
-**Functions of HTTPS**
+#### **Functions of HTTPS**
 - **Encryption**: HTTPS protects data in transit. This protection secures data from unauthorized access. This is important because the information in transit could be sensitive or confidential. Examples of such data include; passwords, credit card details, and classified information.
 
 - **Authentication**: HTTPS uses digital certificates (Secure Sockets Layer/Transport Layer Security) to authenticate the identity of the web servers and establish a trusted connection between the client and the server. This authentication prevents phishing and other forms of cyber attacks as each client is verified before any authorized action.
@@ -54,7 +55,7 @@ Just like HTTPS, HTTP is used to transfer data between a client and a server. Ho
 
 - **Integrity**: Data in transit can not be intercepted or modified, hence the integrity of data is ensured.
 
-**HTTPS METHODS**
+#### **HTTPS METHODS**
 HTTPS methods are a set of commands used in HTTP requests to interact with web resources. They indicate the action that the client wishes to perform on the web server resource.
 Here is a list of HTTPS methods:
 
